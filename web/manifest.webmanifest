@@ -1,0 +1,11 @@
+{
+  "name":"משמר הגחלת • Nightwatch",
+  "short_name":"Nightwatch",
+  "lang":"he","dir":"rtl",
+  "id":"./","start_url":"./","scope":"./",
+  "display":"standalone","background_color":"#070e19","theme_color":"#080f1c",
+  "icons":[
+    {"src":"icon-192.png","type":"image/png","sizes":"192x192"},
+    {"src":"icon-512.png","type":"image/png","sizes":"512x512"}
+  ]
+}

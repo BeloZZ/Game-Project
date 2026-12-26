@@ -1,0 +1,10 @@
+{
+  "name":"nightwatch-rpg",
+  "private":true,
+  "version":"0.2.1",
+  "scripts":{
+    "start":"node serve.cjs",
+    "test":"node tests/game.cjs && node tests/foundation.cjs"
+  },
+  "engines":{"node":">=20"}
+}

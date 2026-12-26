@@ -1,0 +1,1302 @@
+[
+  {
+    "week": 1,
+    "quarter": 1,
+    "mega": false,
+    "theme": "ניצוץ ראשון",
+    "modifier": "מכה שלישית מציתה לעוד 15% נזק",
+    "newSku": {
+      "id": "w01",
+      "name": "גלימת גחלים",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 590
+    },
+    "bundle": {
+      "id": "b01",
+      "name": "ערכת ניצוץ ראשון",
+      "persona": "חדשים",
+      "tier": "A",
+      "agorot": 990,
+      "contents": [
+        "גלימת גחלים",
+        "צבע חלופי ואימוג׳י ניצוץ ראשון"
+      ]
+    }
+  },
+  {
+    "week": 2,
+    "quarter": 1,
+    "mega": false,
+    "theme": "שומר הסף",
+    "modifier": "חסימה מושלמת מעניקה מוקד נוסף",
+    "newSku": {
+      "id": "w02",
+      "name": "מגן בזלת",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b02",
+      "name": "ערכת שומר הסף",
+      "persona": "לוחמים",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "מגן בזלת",
+        "צבע חלופי ואימוג׳י שומר הסף"
+      ]
+    }
+  },
+  {
+    "week": 3,
+    "quarter": 1,
+    "mega": false,
+    "theme": "סוד הכבשן",
+    "modifier": "פירוק מעניק אבק נוסף",
+    "newSku": {
+      "id": "w03",
+      "name": "פטיש נחושת",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b03",
+      "name": "ערכת סוד הכבשן",
+      "persona": "גמדים",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "פטיש נחושת",
+        "צבע חלופי ואימוג׳י סוד הכבשן"
+      ]
+    }
+  },
+  {
+    "week": 4,
+    "quarter": 1,
+    "mega": false,
+    "theme": "לילה כחול",
+    "modifier": "קסם פוגע גם במלווה ב־30%",
+    "newSku": {
+      "id": "w04",
+      "name": "שובל שביטים",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b04",
+      "name": "ערכת לילה כחול",
+      "persona": "קוסמים",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "שובל שביטים",
+        "צבע חלופי ואימוג׳י לילה כחול"
+      ]
+    }
+  },
+  {
+    "week": 5,
+    "quarter": 1,
+    "mega": false,
+    "theme": "שיירת האפר",
+    "modifier": "תרומת עזרה ראשונה כפולה",
+    "newSku": {
+      "id": "w05",
+      "name": "דגל שיירה",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b05",
+      "name": "ערכת שיירת האפר",
+      "persona": "גילדות",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "דגל שיירה",
+        "צבע חלופי ואימוג׳י שיירת האפר"
+      ]
+    }
+  },
+  {
+    "week": 6,
+    "quarter": 1,
+    "mega": false,
+    "theme": "לב הפחם",
+    "modifier": "אויבים בוערים סופגים עוד 5%",
+    "newSku": {
+      "id": "w06",
+      "name": "ליבת גחלת",
+      "type": "gear",
+      "quantity": 1,
+      "agorot": 3090
+    },
+    "bundle": {
+      "id": "b06",
+      "name": "ערכת לב הפחם",
+      "persona": "בוני־דמות",
+      "tier": "C",
+      "agorot": 3490,
+      "contents": [
+        "ליבת גחלת",
+        "מתכון קוסמטי למעטפת הליבה"
+      ]
+    }
+  },
+  {
+    "week": 7,
+    "quarter": 1,
+    "mega": false,
+    "theme": "מכרות שקטים",
+    "modifier": "בחירה בין שני מסלולי שלל",
+    "newSku": {
+      "id": "w07",
+      "name": "ערכת מסעות",
+      "type": "consumable",
+      "quantity": 3,
+      "agorot": 590
+    },
+    "bundle": {
+      "id": "b07",
+      "name": "ערכת מכרות שקטים",
+      "persona": "עסוקים",
+      "tier": "A",
+      "agorot": 990,
+      "contents": [
+        "ערכת מסעות ×3",
+        "2 כרטיסי דילוג נוספים"
+      ]
+    }
+  },
+  {
+    "week": 8,
+    "quarter": 1,
+    "mega": false,
+    "theme": "משמר אדום",
+    "modifier": "מגן נמשך עוד פעימה",
+    "newSku": {
+      "id": "w08",
+      "name": "קסדת קרן",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b08",
+      "name": "ערכת משמר אדום",
+      "persona": "מגינים",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "קסדת קרן",
+        "צבע חלופי ואימוג׳י משמר אדום"
+      ]
+    }
+  },
+  {
+    "week": 9,
+    "quarter": 1,
+    "mega": false,
+    "theme": "עשן כסף",
+    "modifier": "בוס נעלם לפעימה אחרי כל אזהרה שנייה",
+    "newSku": {
+      "id": "w09",
+      "name": "הילה כסופה",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 3090
+    },
+    "bundle": {
+      "id": "b09",
+      "name": "ערכת עשן כסף",
+      "persona": "אספנים",
+      "tier": "C",
+      "agorot": 3490,
+      "contents": [
+        "הילה כסופה",
+        "צבע חלופי ואימוג׳י עשן כסף"
+      ]
+    }
+  },
+  {
+    "week": 10,
+    "quarter": 1,
+    "mega": false,
+    "theme": "ברית ברזל",
+    "modifier": "שבירת שריון מרפאת 3% חיים",
+    "newSku": {
+      "id": "w10",
+      "name": "סמל סדן",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b10",
+      "name": "ערכת ברית ברזל",
+      "persona": "גמדים",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "סמל סדן",
+        "צבע חלופי ואימוג׳י ברית ברזל"
+      ]
+    }
+  },
+  {
+    "week": 11,
+    "quarter": 1,
+    "mega": false,
+    "theme": "אור אחרון",
+    "modifier": "מתחת לחצי חיים מוקד ראשון כפול",
+    "newSku": {
+      "id": "w11",
+      "name": "מטה נר",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 590
+    },
+    "bundle": {
+      "id": "b11",
+      "name": "ערכת אור אחרון",
+      "persona": "קוסמים",
+      "tier": "A",
+      "agorot": 990,
+      "contents": [
+        "מטה נר",
+        "צבע חלופי ואימוג׳י אור אחרון"
+      ]
+    }
+  },
+  {
+    "week": 12,
+    "quarter": 1,
+    "mega": false,
+    "theme": "צעד ענק",
+    "modifier": "התקפה כבדה כל שש פעימות",
+    "newSku": {
+      "id": "w12",
+      "name": "עקבות לבה",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b12",
+      "name": "ערכת צעד ענק",
+      "persona": "משלימים",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "עקבות לבה",
+        "צבע חלופי ואימוג׳י צעד ענק"
+      ]
+    }
+  },
+  {
+    "week": 13,
+    "quarter": 1,
+    "mega": true,
+    "theme": "התפרצות",
+    "modifier": "אזור כבשנים ובוס ענק הזכוכית עם שני מגנים",
+    "newSku": {
+      "id": "w13",
+      "name": "מעבר הר הגעש",
+      "type": "pass",
+      "quantity": 1,
+      "agorot": 3090
+    },
+    "bundle": {
+      "id": "b13",
+      "name": "ערכת התפרצות",
+      "persona": "עונתיים",
+      "tier": "C",
+      "agorot": 3490,
+      "contents": [
+        "מעבר הר הגעש",
+        "מסגרת עונתית ודיוקן הבוס"
+      ]
+    }
+  },
+  {
+    "week": 14,
+    "quarter": 2,
+    "mega": false,
+    "theme": "גל ראשון",
+    "modifier": "כל פעולה רביעית מחזירה 2% חיים",
+    "newSku": {
+      "id": "w14",
+      "name": "גלימת קצף",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 590
+    },
+    "bundle": {
+      "id": "b14",
+      "name": "ערכת גל ראשון",
+      "persona": "חדשים",
+      "tier": "A",
+      "agorot": 990,
+      "contents": [
+        "גלימת קצף",
+        "צבע חלופי ואימוג׳י גל ראשון"
+      ]
+    }
+  },
+  {
+    "week": 15,
+    "quarter": 2,
+    "mega": false,
+    "theme": "מלח וסער",
+    "modifier": "מכה אחרי הגנה פוגעת פעמיים ב־60%",
+    "newSku": {
+      "id": "w15",
+      "name": "חרב אלמוג",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b15",
+      "name": "ערכת מלח וסער",
+      "persona": "לוחמים",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "חרב אלמוג",
+        "צבע חלופי ואימוג׳י מלח וסער"
+      ]
+    }
+  },
+  {
+    "week": 16,
+    "quarter": 2,
+    "mega": false,
+    "theme": "נמל רפאים",
+    "modifier": "גל תגבורת בחצי חיי הבוס",
+    "newSku": {
+      "id": "w16",
+      "name": "עוגן רפאים",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b16",
+      "name": "ערכת נמל רפאים",
+      "persona": "גמדים",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "עוגן רפאים",
+        "צבע חלופי ואימוג׳י נמל רפאים"
+      ]
+    }
+  },
+  {
+    "week": 17,
+    "quarter": 2,
+    "mega": false,
+    "theme": "פנס המצולות",
+    "modifier": "סימון נמשך פעימה נוספת",
+    "newSku": {
+      "id": "w17",
+      "name": "כדור גאות",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b17",
+      "name": "ערכת פנס המצולות",
+      "persona": "קוסמים",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "כדור גאות",
+        "צבע חלופי ואימוג׳י פנס המצולות"
+      ]
+    }
+  },
+  {
+    "week": 18,
+    "quarter": 2,
+    "mega": false,
+    "theme": "צי הלילה",
+    "modifier": "שלושה משתתפים פותחים נתיב חלופי",
+    "newSku": {
+      "id": "w18",
+      "name": "דגל מפרש",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b18",
+      "name": "ערכת צי הלילה",
+      "persona": "גילדות",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "דגל מפרש",
+        "צבע חלופי ואימוג׳י צי הלילה"
+      ]
+    }
+  },
+  {
+    "week": 19,
+    "quarter": 2,
+    "mega": false,
+    "theme": "פנינת עומק",
+    "modifier": "טכניקה מעניקה מגן 3%",
+    "newSku": {
+      "id": "w19",
+      "name": "ליבת גאות",
+      "type": "gear",
+      "quantity": 1,
+      "agorot": 3090
+    },
+    "bundle": {
+      "id": "b19",
+      "name": "ערכת פנינת עומק",
+      "persona": "בוני־דמות",
+      "tier": "C",
+      "agorot": 3490,
+      "contents": [
+        "ליבת גאות",
+        "מתכון קוסמטי למעטפת הליבה"
+      ]
+    }
+  },
+  {
+    "week": 20,
+    "quarter": 2,
+    "mega": false,
+    "theme": "מפת זרמים",
+    "modifier": "מפת אוצר אחרי שני קרבות",
+    "newSku": {
+      "id": "w20",
+      "name": "ערכת ניווט",
+      "type": "consumable",
+      "quantity": 3,
+      "agorot": 590
+    },
+    "bundle": {
+      "id": "b20",
+      "name": "ערכת מפת זרמים",
+      "persona": "עסוקים",
+      "tier": "A",
+      "agorot": 990,
+      "contents": [
+        "ערכת ניווט ×3",
+        "2 כרטיסי דילוג נוספים"
+      ]
+    }
+  },
+  {
+    "week": 21,
+    "quarter": 2,
+    "mega": false,
+    "theme": "שובר גלים",
+    "modifier": "הגנה מסירה רעל",
+    "newSku": {
+      "id": "w21",
+      "name": "מגן צדף",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b21",
+      "name": "ערכת שובר גלים",
+      "persona": "מגינים",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "מגן צדף",
+        "צבע חלופי ואימוג׳י שובר גלים"
+      ]
+    }
+  },
+  {
+    "week": 22,
+    "quarter": 2,
+    "mega": false,
+    "theme": "גשם כוכבים",
+    "modifier": "כל פעימה חמישית מסמנת אויב",
+    "newSku": {
+      "id": "w22",
+      "name": "שובל מדוזות",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 3090
+    },
+    "bundle": {
+      "id": "b22",
+      "name": "ערכת גשם כוכבים",
+      "persona": "אספנים",
+      "tier": "C",
+      "agorot": 3490,
+      "contents": [
+        "שובל מדוזות",
+        "צבע חלופי ואימוג׳י גשם כוכבים"
+      ]
+    }
+  },
+  {
+    "week": 23,
+    "quarter": 2,
+    "mega": false,
+    "theme": "המספנה",
+    "modifier": "ריסוק פוגע גם בתוספות ב־25%",
+    "newSku": {
+      "id": "w23",
+      "name": "זקן קצף",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b23",
+      "name": "ערכת המספנה",
+      "persona": "גמדים",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "זקן קצף",
+        "צבע חלופי ואימוג׳י המספנה"
+      ]
+    }
+  },
+  {
+    "week": 24,
+    "quarter": 2,
+    "mega": false,
+    "theme": "שירת הלווייתן",
+    "modifier": "הבוס מרפא 3% אם ההכנה לא נשברה",
+    "newSku": {
+      "id": "w24",
+      "name": "הילה תכולה",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 590
+    },
+    "bundle": {
+      "id": "b24",
+      "name": "ערכת שירת הלווייתן",
+      "persona": "קוסמים",
+      "tier": "A",
+      "agorot": 990,
+      "contents": [
+        "הילה תכולה",
+        "צבע חלופי ואימוג׳י שירת הלווייתן"
+      ]
+    }
+  },
+  {
+    "week": 25,
+    "quarter": 2,
+    "mega": false,
+    "theme": "אוצר שקוע",
+    "modifier": "בחירת חומר אחרי ניצחון",
+    "newSku": {
+      "id": "w25",
+      "name": "ארגז פנינים",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b25",
+      "name": "ערכת אוצר שקוע",
+      "persona": "משלימים",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "ארגז פנינים",
+        "צבע חלופי ואימוג׳י אוצר שקוע"
+      ]
+    }
+  },
+  {
+    "week": 26,
+    "quarter": 2,
+    "mega": true,
+    "theme": "שפל שחור",
+    "modifier": "אזור שוניות ובוס לווייתן עם שלושה עוגנים",
+    "newSku": {
+      "id": "w26",
+      "name": "מעבר תהומות",
+      "type": "pass",
+      "quantity": 1,
+      "agorot": 3090
+    },
+    "bundle": {
+      "id": "b26",
+      "name": "ערכת שפל שחור",
+      "persona": "עונתיים",
+      "tier": "C",
+      "agorot": 3490,
+      "contents": [
+        "מעבר תהומות",
+        "מסגרת עונתית ודיוקן הבוס"
+      ]
+    }
+  },
+  {
+    "week": 27,
+    "quarter": 3,
+    "mega": false,
+    "theme": "זרע פרא",
+    "modifier": "אויב מצמיח מגן כל שמונה פעימות",
+    "newSku": {
+      "id": "w27",
+      "name": "גלימת קיסוס",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 590
+    },
+    "bundle": {
+      "id": "b27",
+      "name": "ערכת זרע פרא",
+      "persona": "חדשים",
+      "tier": "A",
+      "agorot": 990,
+      "contents": [
+        "גלימת קיסוס",
+        "צבע חלופי ואימוג׳י זרע פרא"
+      ]
+    }
+  },
+  {
+    "week": 28,
+    "quarter": 3,
+    "mega": false,
+    "theme": "דרך הצייד",
+    "modifier": "פגיעה באויב מסומן מרפאת 2%",
+    "newSku": {
+      "id": "w28",
+      "name": "להב קוץ",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b28",
+      "name": "ערכת דרך הצייד",
+      "persona": "לוחמים",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "להב קוץ",
+        "צבע חלופי ואימוג׳י דרך הצייד"
+      ]
+    }
+  },
+  {
+    "week": 29,
+    "quarter": 3,
+    "mega": false,
+    "theme": "מעגל עצים",
+    "modifier": "שבירה עוצרת צמיחה לשש פעימות",
+    "newSku": {
+      "id": "w29",
+      "name": "פטיש שורש",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b29",
+      "name": "ערכת מעגל עצים",
+      "persona": "גמדים",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "פטיש שורש",
+        "צבע חלופי ואימוג׳י מעגל עצים"
+      ]
+    }
+  },
+  {
+    "week": 30,
+    "quarter": 3,
+    "mega": false,
+    "theme": "ירח ירוק",
+    "modifier": "כישוף שלישי מחזיר מוקד",
+    "newSku": {
+      "id": "w30",
+      "name": "מטה נבטים",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b30",
+      "name": "ערכת ירח ירוק",
+      "persona": "קוסמים",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "מטה נבטים",
+        "צבע חלופי ואימוג׳י ירח ירוק"
+      ]
+    }
+  },
+  {
+    "week": 31,
+    "quarter": 3,
+    "mega": false,
+    "theme": "שומרי היער",
+    "modifier": "עזרה פותחת סיפור גילדה",
+    "newSku": {
+      "id": "w31",
+      "name": "דגל ינשוף",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b31",
+      "name": "ערכת שומרי היער",
+      "persona": "גילדות",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "דגל ינשוף",
+        "צבע חלופי ואימוג׳י שומרי היער"
+      ]
+    }
+  },
+  {
+    "week": 32,
+    "quarter": 3,
+    "mega": false,
+    "theme": "שרף עתיק",
+    "modifier": "הגנה מפעילה קוצים ב־20% מההתקפה",
+    "newSku": {
+      "id": "w32",
+      "name": "ליבת שרף",
+      "type": "gear",
+      "quantity": 1,
+      "agorot": 3090
+    },
+    "bundle": {
+      "id": "b32",
+      "name": "ערכת שרף עתיק",
+      "persona": "בוני־דמות",
+      "tier": "C",
+      "agorot": 3490,
+      "contents": [
+        "ליבת שרף",
+        "מתכון קוסמטי למעטפת הליבה"
+      ]
+    }
+  },
+  {
+    "week": 33,
+    "quarter": 3,
+    "mega": false,
+    "theme": "נתיב נסתר",
+    "modifier": "בחירת ברכה לפני הבוס",
+    "newSku": {
+      "id": "w33",
+      "name": "ערכת סייר",
+      "type": "consumable",
+      "quantity": 3,
+      "agorot": 590
+    },
+    "bundle": {
+      "id": "b33",
+      "name": "ערכת נתיב נסתר",
+      "persona": "עסוקים",
+      "tier": "A",
+      "agorot": 990,
+      "contents": [
+        "ערכת סייר ×3",
+        "2 כרטיסי דילוג נוספים"
+      ]
+    }
+  },
+  {
+    "week": 34,
+    "quarter": 3,
+    "mega": false,
+    "theme": "צל העלים",
+    "modifier": "התקפה כבדה מתפצלת לשתי פגיעות באותה פעימה",
+    "newSku": {
+      "id": "w34",
+      "name": "ברדס שועל",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b34",
+      "name": "ערכת צל העלים",
+      "persona": "מגינים",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "ברדס שועל",
+        "צבע חלופי ואימוג׳י צל העלים"
+      ]
+    }
+  },
+  {
+    "week": 35,
+    "quarter": 3,
+    "mega": false,
+    "theme": "גחליליות",
+    "modifier": "פעם בקרב החיים עולים ב־10% בסף רבע",
+    "newSku": {
+      "id": "w35",
+      "name": "שובל זהב",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 3090
+    },
+    "bundle": {
+      "id": "b35",
+      "name": "ערכת גחליליות",
+      "persona": "אספנים",
+      "tier": "C",
+      "agorot": 3490,
+      "contents": [
+        "שובל זהב",
+        "צבע חלופי ואימוג׳י גחליליות"
+      ]
+    }
+  },
+  {
+    "week": 36,
+    "quarter": 3,
+    "mega": false,
+    "theme": "גשר שורשים",
+    "modifier": "מגן נשבר אחרי שתי טכניקות",
+    "newSku": {
+      "id": "w36",
+      "name": "כפפות קליפה",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b36",
+      "name": "ערכת גשר שורשים",
+      "persona": "גמדים",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "כפפות קליפה",
+        "צבע חלופי ואימוג׳י גשר שורשים"
+      ]
+    }
+  },
+  {
+    "week": 37,
+    "quarter": 3,
+    "mega": false,
+    "theme": "אבק פיות",
+    "modifier": "סימון מזמן פרפר שפוגע ב־40% מההתקפה",
+    "newSku": {
+      "id": "w37",
+      "name": "כתר פריחה",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 590
+    },
+    "bundle": {
+      "id": "b37",
+      "name": "ערכת אבק פיות",
+      "persona": "קוסמים",
+      "tier": "A",
+      "agorot": 990,
+      "contents": [
+        "כתר פריחה",
+        "צבע חלופי ואימוג׳י אבק פיות"
+      ]
+    }
+  },
+  {
+    "week": 38,
+    "quarter": 3,
+    "mega": false,
+    "theme": "הלקט האחרון",
+    "modifier": "אבק כפול בפירוק הראשון ביום",
+    "newSku": {
+      "id": "w38",
+      "name": "תיק בלוטים",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b38",
+      "name": "ערכת הלקט האחרון",
+      "persona": "משלימים",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "תיק בלוטים",
+        "צבע חלופי ואימוג׳י הלקט האחרון"
+      ]
+    }
+  },
+  {
+    "week": 39,
+    "quarter": 3,
+    "mega": true,
+    "theme": "לב היער",
+    "modifier": "אזור חופה ובוס עץ עם שורשים מתחדשים",
+    "newSku": {
+      "id": "w39",
+      "name": "מעבר חורשה",
+      "type": "pass",
+      "quantity": 1,
+      "agorot": 3090
+    },
+    "bundle": {
+      "id": "b39",
+      "name": "ערכת לב היער",
+      "persona": "עונתיים",
+      "tier": "C",
+      "agorot": 3490,
+      "contents": [
+        "מעבר חורשה",
+        "מסגרת עונתית ודיוקן הבוס"
+      ]
+    }
+  },
+  {
+    "week": 40,
+    "quarter": 4,
+    "mega": false,
+    "theme": "כפור ראשון",
+    "modifier": "אחרי ארבע מכות רצופות מאבדים מוקד אחד",
+    "newSku": {
+      "id": "w40",
+      "name": "גלימת פתית",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 590
+    },
+    "bundle": {
+      "id": "b40",
+      "name": "ערכת כפור ראשון",
+      "persona": "חדשים",
+      "tier": "A",
+      "agorot": 990,
+      "contents": [
+        "גלימת פתית",
+        "צבע חלופי ואימוג׳י כפור ראשון"
+      ]
+    }
+  },
+  {
+    "week": 41,
+    "quarter": 4,
+    "mega": false,
+    "theme": "להב חורף",
+    "modifier": "הגנה מפשירה ומעניקה מוקד",
+    "newSku": {
+      "id": "w41",
+      "name": "חרב קרח",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b41",
+      "name": "ערכת להב חורף",
+      "persona": "לוחמים",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "חרב קרח",
+        "צבע חלופי ואימוג׳י להב חורף"
+      ]
+    }
+  },
+  {
+    "week": 42,
+    "quarter": 4,
+    "mega": false,
+    "theme": "מצודת שלג",
+    "modifier": "ריסוק מבטל הקפאה",
+    "newSku": {
+      "id": "w42",
+      "name": "פטיש כפור",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b42",
+      "name": "ערכת מצודת שלג",
+      "persona": "גמדים",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "פטיש כפור",
+        "צבע חלופי ואימוג׳י מצודת שלג"
+      ]
+    }
+  },
+  {
+    "week": 43,
+    "quarter": 4,
+    "mega": false,
+    "theme": "קשת צפונית",
+    "modifier": "סימון מכפיל נזק משני",
+    "newSku": {
+      "id": "w43",
+      "name": "מטה זוהר",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b43",
+      "name": "ערכת קשת צפונית",
+      "persona": "קוסמים",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "מטה זוהר",
+        "צבע חלופי ואימוג׳י קשת צפונית"
+      ]
+    }
+  },
+  {
+    "week": 44,
+    "quarter": 4,
+    "mega": false,
+    "theme": "מסדר הלבן",
+    "modifier": "פינג עזרה פותח משימת צוות",
+    "newSku": {
+      "id": "w44",
+      "name": "דגל זאב",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b44",
+      "name": "ערכת מסדר הלבן",
+      "persona": "גילדות",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "דגל זאב",
+        "צבע חלופי ואימוג׳י מסדר הלבן"
+      ]
+    }
+  },
+  {
+    "week": 45,
+    "quarter": 4,
+    "mega": false,
+    "theme": "רסיס שמש",
+    "modifier": "מכה אחרי טכניקה מקבלת 25%",
+    "newSku": {
+      "id": "w45",
+      "name": "ליבת שחר",
+      "type": "gear",
+      "quantity": 1,
+      "agorot": 3090
+    },
+    "bundle": {
+      "id": "b45",
+      "name": "ערכת רסיס שמש",
+      "persona": "בוני־דמות",
+      "tier": "C",
+      "agorot": 3490,
+      "contents": [
+        "ליבת שחר",
+        "מתכון קוסמטי למעטפת הליבה"
+      ]
+    }
+  },
+  {
+    "week": 46,
+    "quarter": 4,
+    "mega": false,
+    "theme": "דרך השלג",
+    "modifier": "קרב שני מתחיל עם מוקד",
+    "newSku": {
+      "id": "w46",
+      "name": "ערכת מטפס",
+      "type": "consumable",
+      "quantity": 3,
+      "agorot": 590
+    },
+    "bundle": {
+      "id": "b46",
+      "name": "ערכת דרך השלג",
+      "persona": "עסוקים",
+      "tier": "A",
+      "agorot": 990,
+      "contents": [
+        "ערכת מטפס ×3",
+        "2 כרטיסי דילוג נוספים"
+      ]
+    }
+  },
+  {
+    "week": 47,
+    "quarter": 4,
+    "mega": false,
+    "theme": "שומר הקרחון",
+    "modifier": "הגנה מקטינה גם את המכה הבאה ב־30%",
+    "newSku": {
+      "id": "w47",
+      "name": "מגן שקוף",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b47",
+      "name": "ערכת שומר הקרחון",
+      "persona": "מגינים",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "מגן שקוף",
+        "צבע חלופי ואימוג׳י שומר הקרחון"
+      ]
+    }
+  },
+  {
+    "week": 48,
+    "quarter": 4,
+    "mega": false,
+    "theme": "ליל מראות",
+    "modifier": "כפיל עם 10% מחיי הבוס מופיע בחצי",
+    "newSku": {
+      "id": "w48",
+      "name": "שובל מנסרה",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 3090
+    },
+    "bundle": {
+      "id": "b48",
+      "name": "ערכת ליל מראות",
+      "persona": "אספנים",
+      "tier": "C",
+      "agorot": 3490,
+      "contents": [
+        "שובל מנסרה",
+        "צבע חלופי ואימוג׳י ליל מראות"
+      ]
+    }
+  },
+  {
+    "week": 49,
+    "quarter": 4,
+    "mega": false,
+    "theme": "נפח הכוכבים",
+    "modifier": "שבירה מסירה את הכפיל",
+    "newSku": {
+      "id": "w49",
+      "name": "מסכת פלדה",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b49",
+      "name": "ערכת נפח הכוכבים",
+      "persona": "גמדים",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "מסכת פלדה",
+        "צבע חלופי ואימוג׳י נפח הכוכבים"
+      ]
+    }
+  },
+  {
+    "week": 50,
+    "quarter": 4,
+    "mega": false,
+    "theme": "חצות סגול",
+    "modifier": "כל טכניקה שנייה מאריכה סימון",
+    "newSku": {
+      "id": "w50",
+      "name": "הילה סגולה",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 590
+    },
+    "bundle": {
+      "id": "b50",
+      "name": "ערכת חצות סגול",
+      "persona": "קוסמים",
+      "tier": "A",
+      "agorot": 990,
+      "contents": [
+        "הילה סגולה",
+        "צבע חלופי ואימוג׳י חצות סגול"
+      ]
+    }
+  },
+  {
+    "week": 51,
+    "quarter": 4,
+    "mega": false,
+    "theme": "שיבת האור",
+    "modifier": "בחירת אחד משלושה בוסים קודמים",
+    "newSku": {
+      "id": "w51",
+      "name": "כתר זריחה",
+      "type": "cosmetic",
+      "quantity": 1,
+      "agorot": 1590
+    },
+    "bundle": {
+      "id": "b51",
+      "name": "ערכת שיבת האור",
+      "persona": "משלימים",
+      "tier": "B",
+      "agorot": 1990,
+      "contents": [
+        "כתר זריחה",
+        "צבע חלופי ואימוג׳י שיבת האור"
+      ]
+    }
+  },
+  {
+    "week": 52,
+    "quarter": 4,
+    "mega": true,
+    "theme": "השמש השנייה",
+    "modifier": "מצודת שמיים ובוס דרקון שמחליף בין שלושה יסודות",
+    "newSku": {
+      "id": "w52",
+      "name": "מעבר ליקוי",
+      "type": "pass",
+      "quantity": 1,
+      "agorot": 3090
+    },
+    "bundle": {
+      "id": "b52",
+      "name": "ערכת השמש השנייה",
+      "persona": "עונתיים",
+      "tier": "C",
+      "agorot": 3490,
+      "contents": [
+        "מעבר ליקוי",
+        "מסגרת עונתית ודיוקן הבוס"
+      ]
+    }
+  }
+]
