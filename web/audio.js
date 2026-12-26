@@ -26,6 +26,7 @@ function schedule(){
 }
 const wanted=()=>on&&!document.hidden&&root.className!=='fight'
 function update(){
+ btn.hidden=root.className==='fight'
  if(!ctx)return
  const t=ctx.currentTime
  gain.gain.cancelScheduledValues(t);gain.gain.setTargetAtTime(wanted()?.35:0,t,.25)
@@ -41,7 +42,7 @@ function unlock(){
 }
 const btn=document.createElement('button')
 btn.type='button'
-btn.style.cssText='position:fixed;z-index:20;inset-inline-end:10px;top:calc(72px + env(safe-area-inset-top,0px));width:44px;height:44px;min-height:0;padding:0;margin:0;border-radius:50%;font-size:20px'
+btn.style.cssText='position:fixed;z-index:20;inset-inline-end:10px;top:calc(138px + env(safe-area-inset-top,0px));width:44px;height:44px;min-height:0;padding:0;margin:0;border-radius:50%;font-size:20px'
 function label(){btn.textContent=on?'🔊':'🔇';btn.setAttribute('aria-label',on?'השתקת מוזיקה':'הפעלת מוזיקה')}
 btn.onclick=()=>{on=!on;try{localStorage.setItem(key,on?'on':'off')}catch{}label();unlock()}
 label();document.body.append(btn)

@@ -48,3 +48,33 @@ canvas{position:absolute;width:100%;height:100%;inset:0}
  .pin{font-size:13px}.pin:after{inset:-15px 0 0}.mapview .nav{flex-wrap:wrap}.nav button{min-width:40%}
  .hud{flex-wrap:wrap}.avatar .sprite{width:38px}
 }
+
+.hud{display:block;padding:6px 10px 8px;background:linear-gradient(#1c2740,#0a1120);border-bottom:2px solid #b8915a;box-shadow:0 4px 14px #000a;position:relative;z-index:3}
+.hudtop{display:flex;justify-content:space-between;align-items:center}
+.hudtop>.plain{width:auto;min-height:36px;padding:4px 14px}
+.xp{display:block;width:92px;height:5px;background:#000a;border-radius:3px;margin-top:3px}
+.xp u{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,#64d9ff,#c99bff)}
+.wallet{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:6px}
+.wallet .res{display:grid;grid-template-columns:auto auto;justify-content:center;align-items:center;column-gap:5px;margin:0;padding:3px 2px;min-height:44px;border-radius:10px;background:linear-gradient(#2b3550,#0d1424);box-shadow:inset 0 1px #ffffff22,0 2px 5px #0008}
+.res i{font-style:normal;font-size:18px}.res b{font-size:17px;color:#ffe4a4}.res small{grid-column:1/-1;font-size:11px;line-height:1;opacity:.8}
+.map{box-shadow:inset 0 0 70px #030716cc}
+.map h2{font-family:Georgia,serif;letter-spacing:2px;color:#ffe9b0;text-shadow:0 0 14px #ffb347aa,0 2px 3px #000}
+.pin{border-radius:20px;border-width:2px;animation:glow 3s ease-in-out infinite}
+.pin:before{font-size:15px}
+.p0:before{content:'🔮'}.p1:before{content:'⚔️'}.p2:before{content:'🔔'}.p3:before{content:'🏮'}.p4:before{content:'⚒️'}.p5:before{content:'🔥'}
+@keyframes glow{50%{box-shadow:0 0 16px 3px #ffc46199,inset 0 0 0 2px #121929}}
+.fly{position:absolute;width:5px;height:5px;border-radius:50%;background:#ffe59a;box-shadow:0 0 9px 3px #ffbd4d;pointer-events:none;animation:fly 7s ease-in-out infinite}
+@keyframes fly{0%,100%{opacity:0;transform:translate(0,0)}50%{opacity:.9;transform:translate(14px,-30px)}}
+@media(prefers-reduced-motion:reduce){.pin{animation:none}.fly{display:none}}
+@media(orientation:landscape) and (max-height:600px){.hud{grid-column:1}.wallet{grid-template-columns:1fr 1fr}}
+/* dark fantasy city */
+.map{background:radial-gradient(circle at 82% 7%,#dbe8ff55,transparent 16%),linear-gradient(#0a0c2855,#12062422 45%,#02040c77),url(town.webp) center/100% 100%;box-shadow:inset 0 0 80px 10px #01020acc}
+.map::before,.map::after{content:'';position:absolute;inset:0;pointer-events:none}
+.map::before{background:radial-gradient(ellipse 70% 9% at 20% 45%,#9fb0e040,transparent),radial-gradient(ellipse 80% 10% at 80% 74%,#9fb0e038,transparent),radial-gradient(ellipse 60% 8% at 40% 96%,#9fb0e040,transparent);animation:mist 14s ease-in-out infinite alternate}
+.map::after{background:radial-gradient(circle at 50% 42%,#ff8a2a88,transparent 15%),radial-gradient(circle at 24% 80%,#ff6a1acc,transparent 18%),radial-gradient(circle at 75% 85%,#ff8a2acc,transparent 17%),radial-gradient(circle at 25% 18%,#a45cff77,transparent 19%);mix-blend-mode:screen;animation:torch 2.6s ease-in-out infinite}
+@keyframes mist{from{transform:translateX(-4%)}to{transform:translateX(4%)}}
+@keyframes torch{50%{opacity:.6}}
+.map{overflow:hidden}
+.pin{z-index:2;background:linear-gradient(#24162e,#08060f);border-color:#a9844f}
+.fly{z-index:1}
+@media(prefers-reduced-motion:reduce){.map::before,.map::after{animation:none}}

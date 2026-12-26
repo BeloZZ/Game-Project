@@ -12,9 +12,13 @@ const monsters=[
  ['מלך השורשים',145,8,16,'מצמיח מחסום של 12 בחצי חיים.','כתר שורשים'],
  ['שד הלוע',175,9,12,'מתחת לחצי חיים עוצמת המכות עולה ב־3.','קרן בזלת'],
  ['ענק הקרחון',208,10,25,'מחדש 8 מגן בכל הכנה למכה כבדה.','לב הקרחון']]
+const arms=[['מטה הדיו','שרביט הלהבה','ספר המשמר'],['פטיש ההד','גרזן הזעם','מגן הסדן'],['להב המחר','חרב כפולה','חרב ומגן']]
+// [attack, health, gold price]
+const armStats=[[0,0,0],[3,-12,60],[-2,20,60]]
+const gear=s=>armStats[s.w||0]
 const rank=s=>Math.min(6,1+Math.floor(s.xp/100))
-const atk=s=>heroes[s.id].a+rank(s)-1+s.forge*2+(s.choice===1?2:0)
-const health=s=>heroes[s.id].hp+6*(rank(s)-1)+(s.choice===0?12:0)
+const atk=s=>heroes[s.id].a+rank(s)-1+s.forge*2+(s.choice===1?2:0)+gear(s)[0]
+const health=s=>heroes[s.id].hp+6*(rank(s)-1)+(s.choice===0?12:0)+gear(s)[1]
 function spawn(s,i){
  let [,full,,shield]=monsters[i],max=health(s)
  return {i,max,hp:max,enemy:full,full,shield,bar:0,f:s.talent===0?1:0,turn:0,log:monsters[i][4]}

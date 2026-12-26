@@ -35,15 +35,20 @@ function pick(){
  <small>${['מעט חיים. כדאי לשמור על תזמון ההגנה.','עמידות גבוהה, מכה רגילה חלשה יותר.','מכת נגד חזקה שדורשת ניהול מוקד.'][id]}</small>
  ${button('כניסה לתל־פעמון','start','cta')}<small>ניתן להחליף מראה בעיר ללא עלות</small>`)
 }
-function hud(){return `<header class="hud"><button class="avatar" data-do="profile">${art(save.id+3*save.sex)}<span>${title()}<small>דרגה ${rank(save)}</small></span></button><b>${save.gold} זהב</b>${button('שער','home','plain')}</header>`}
+function hud(){
+const gems=save.wins.slice(3).filter(Boolean).length,loot=save.wins.reduce((a,b)=>a+b,0)
+const chip=(icon,value,label,cmd)=>`<button class="res" data-do="${cmd}" aria-label="${label} ${value}"><i aria-hidden="true">${icon}</i><b>${value}</b><small>${label}</small></button>`
+return `<header class="hud"><div class="hudtop"><button class="avatar" data-do="profile">${art(save.id+3*save.sex)}<span>${title()}<small>דרגה ${rank(save)}</small><em class="xp"><u style="width:${rank(save)<6?save.xp%100:100}%"></u></em></span></button>${button('שער','home','plain')}</div>
+<div class="wallet">${chip('🪙',save.gold,'זהב','market')+chip('💎',gems,'יהלומים','quests')+chip('🧪',save.pots,'שיקויים','market')+chip('🎒',loot,'שלל','bag')}</div></header>`}
 const places=[['מגדל הסודות','story'],['שער הציד','map'],['מגדל הפעמון','bells'],['שוק הלילה','market'],['נפחייה','smith'],['מדורה','camp']]
 function town(){
  let hint=save.legacy?'השמירה הועברה לעיר. קרבות מהגרסה הקודמת הסתיימו.':save.choice==null?'התחלה מומלצת · במגדל הסודות מחכה זיכרון אישי.':!save.forge?'בארי הנפח מוכן לשדרג את הנשק שלך.':!save.wins.some(Boolean)?'שער הציד פתוח. אפשר גם להישאר ולחקור את העיר.':'שלל הציד והיכולות מחכים בתיק ובספר הדמות.'
- show('mapview',hud()+`<div class="map"><h2>תל־פעמון</h2>${places.map(([n,k],i)=>button(n,k,'pin p'+i)).join('')}</div>
+ show('mapview',hud()+`<div class="map"><h2>תל־פעמון</h2>${Array.from({length:14},(_,i)=>`<span aria-hidden="true" class="fly" style="left:${8+i*37%85}%;top:${15+i*53%78}%;animation-delay:-${i*.9}s"></span>`).join('')}${places.map(([n,k],i)=>button(n,k,'pin p'+i)).join('')}</div>
  <div class="guide">${hint}</div><div class="row nav">${button('דמות','profile')+button('תיק','bag')+button('משימות','quests')+button('לציד','map','active')}</div>`)
 }
 function page(name,body){show('inner',`<header>${button('→ לעיר','town','plain')}<b>${save.gold} זהב</b></header><h2>${name}</h2>${msg?'<p class="notice" role="status">'+msg+'</p>':''}${body}${button('חזרה לעיר','town','plain')}`);msg=''}
-const weapon=()=>heroes[save.id].weapon+' +'+save.forge
+const weapon=()=>arms[save.id][save.w||0]+' +'+save.forge
+const owns=i=>!i||(save.own||[]).includes(save.id*3+i)
 function visit(k){
  let s=save,h=heroes[s.id],cost=(s.forge+1)*25
  switch(k){
@@ -54,7 +59,7 @@ function visit(k){
  case 'smith':return page('הנפחייה','<h3>'+weapon()+'</h3><p>״הקול במתכת שייך לך. אני רק מגביר אותו.״</p><p>התקפה נוכחית · '+atk(s)+'</p>'+(s.forge<5?button('שיפור ב־2 התקפה · '+cost+' זהב','forge','cta',s.gold<cost):'<b>הנשק הגיע לדרגה המרבית</b>'))
  case 'camp':return page('מדורת המשמר','<p>בכל יציאה מתחילים עם חיים מלאים. בחרו ברכה אחת שתלווה אתכם בציד. אפשר להחליף כאן בכל עת.</p>'+['ניצוץ · מוקד אחד בתחילת הקרב','ביצור · הגנה חוסמת 90% במקום 80%'].map((t,i)=>button((s.talent===i?'✓ ':'')+t,'talent'+i,s.talent===i?'active':'')).join(''))
  case 'bells':return page('מגדל הפעמון',s.bell?'<p>הפעמון זוכר את הנגינה שלך. בתחתיתו חקוקה שמש שנייה.</p>':'<p>״תחילה להבה, אחריה הגאות, ולבסוף מה שנשאר מהאש.״</p><b>פתרון החידה יעניק 30 זהב</b><p>'+ (notes.join(' · ')||'◇ ◇ ◇')+'</p><div class="row">'+['אפר','אש','ים'].map((n,i)=>button(n,'bell'+i)).join('')+'</div>'+button('ניסיון מחדש','clear','plain'))
- case 'bag':return page('תיק המסע','<h3>'+weapon()+'</h3><p>שיקויי גחלת · '+s.pots+'</p>'+s.wins.map((n,i)=>n?'<p>'+monsters[i][5]+' × '+n+'</p>':'').join('')+'<small>כל ניצחון מעניק מזכרת מהאויב. המזכרות הן פריטי אוסף.</small>')
+ case 'bag':return page('תיק המסע','<h3>בחרו נשק</h3><p>התקפה '+atk(s)+' · חיים '+health(s)+'</p>'+armStats.map(([da,dh,c],i)=>{const on=(s.w||0)===i,info=arms[s.id][i]+'<br><small>'+(i?(da>0?'+':'')+da+' התקפה · '+(dh>0?'+':'')+dh+' חיים':'מאוזן')+'</small><br>';return button(info+(on?'✓ בשימוש':owns(i)?'לצייד':'קנייה · '+c+' זהב'),(owns(i)?'equip':'buyw')+i,on?'active':'',!owns(i)&&s.gold<c)}).join('')+'<small>שדרוג הנפח חל על כל הנשקים.</small><p>שיקויי גחלת · '+s.pots+'</p>'+s.wins.map((n,i)=>n?'<p>'+monsters[i][5]+' × '+n+'</p>':'').join('')+'<small>כל ניצחון מעניק מזכרת מהאויב. המזכרות הן פריטי אוסף.</small>')
  case 'quests':return page('יומן המשמר',[['בחירה במגדל הסודות',s.choice!=null],['פתרון חידת הפעמון',s.bell],['שיפור נשק ראשון',s.forge],['בחירת ברכת מדורה',s.talent!=null],...monsters.map((v,i)=>['ניצחון על '+v[0],s.wins[i]])].map(([n,v])=>'<div class="quest">'+(v?'✓':'◇')+'　'+n+'</div>').join('')+'<p>ניצחון ראשון בכל ציד מעניק 100 XP. בדרגה 6 מגיעים לתקרת הפרק.</p>')
  case 'map':return page('לאן נצא הלילה?',lands.map((n,i)=>button(n+'<br><small>'+monsters[i][0]+' · '+monsters[i+3][0]+'</small>','zone'+i,'zone z'+i)).join(''))
  case 'hunt':return page(lands[zone],'<div class="row">'+[zone,zone+3].map(i=>button(art(i,true)+monsters[i][0],'foe'+i,foe===i?'active':'')).join('')+'</div><div class="box"><b>'+monsters[foe][1]+' חיים · '+monsters[foe][2]+' התקפה</b><p>'+monsters[foe][4]+'</p>שלל · '+monsters[foe][5]+' · '+prize(foe)+' זהב</div>'+button('להתחיל קרב','fight','cta')+button('בחירת אזור אחר','map','plain'))
@@ -99,6 +104,8 @@ root.onclick=e=>{
  if(k.startsWith('choose')&&s.choice==null){s.choice=v;p='story'}
  if(k==='buy'){if(s.gold>=15){s.gold-=15;s.pots++;msg='השיקוי נוסף לתיק'}p='market'}
  if(k==='forge'){const cost=25*(s.forge+1);if(s.gold>=cost&&s.forge<5){s.gold-=cost;s.forge++;msg='הנשק שופר'}p='smith'}
+ if(k.startsWith('buyw')&&!owns(v)&&s.gold>=armStats[v][2]){s.gold-=armStats[v][2];(s.own=s.own||[]).push(s.id*3+v);s.w=v;msg='הנשק נרכש';p='bag'}
+ if(k.startsWith('equip')&&owns(v)){s.w=v;p='bag'}
  if(k.startsWith('talent')){s.talent=v;p='camp'}
  if(k==='clear'||k==='bells'){notes=[];p='bells'}
  if(/^bell\d$/.test(k)&&!s.bell){
