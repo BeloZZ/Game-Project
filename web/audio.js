@@ -15,8 +15,18 @@ function note(midi,at,len,type,vol,attack){
  g.gain.setValueAtTime(0,at);g.gain.linearRampToValueAtTime(vol,at+attack);g.gain.exponentialRampToValueAtTime(.001,at+len)
  o.connect(g).connect(gain);o.start(at);o.stop(at+len)
 }
+// Tavern jig: D - G - A - D, quicker and brighter than the city theme
+const jig=[[62,66,69],[55,59,62],[57,61,64],[62,66,69]],tune=[74,78,81,78,76,74,79,0,81,85,83,81,78,0,74,0]
+function tavernStep(){
+ const c=jig[Math.floor(step/6)%4],i=step%6,m=tune[step%16]
+ if(i%3===0)note(c[0]-12,next,.4,'triangle',.35,.01)
+ else c.forEach(n=>note(n,next,.18,'triangle',.07,.01))
+ if(step%96>=24&&m)note(m,next,.3,'sawtooth',.05,.03)
+ next+=.2;step++
+}
 function schedule(){
  while(next<ctx.currentTime+.6){
+  if(root.className.includes('tavern')){tavernStep();continue}
   const chord=chords[Math.floor(step/8)%4],i=step%8,f=flute[Math.floor(step/2)%16]
   note(chord[order[i]]+12,next,1.1,'triangle',.22,.01)
   if(!i)note(chord[0]-12,next,beat*8,'sine',.3,.2)

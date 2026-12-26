@@ -35,12 +35,20 @@ function pick(){
  <small>${['מעט חיים. כדאי לשמור על תזמון ההגנה.','עמידות גבוהה, מכה רגילה חלשה יותר.','מכת נגד חזקה שדורשת ניהול מוקד.'][id]}</small>
  ${button('כניסה לתל־פעמון','start','cta')}<small>ניתן להחליף מראה בעיר ללא עלות</small>`)
 }
+const svg=body=>`<svg viewBox="0 0 32 32" aria-hidden="true" class="ico">${body}</svg>`
+const coin=(c1,c2,mark)=>svg(`<circle cx="16" cy="16" r="14" fill="${c2}"/><circle cx="16" cy="15" r="11" fill="${c1}" stroke="#fff8" stroke-width="1.5"/><path d="${mark}" fill="${c2}"/>`)
+const icons={
+ gold:coin('#ffd34d','#a86a10','M16 7l2.4 5.4 5.6.6-4.2 3.8 1.2 5.7-5-3-5 3 1.2-5.7L8 13l5.6-.6z'),
+ silver:coin('#e3ebf5','#6c7a91','M18 7a8 8 0 1 0 5 13 7 7 0 0 1-5-13z'),
+ gem:svg('<path d="M8 4h16l6 9-14 16L2 13z" fill="#38c6f4"/><path d="M8 4l3 9H2zM24 4l-3 9h9zM11 13h10l-5 16z" fill="#a9ecff"/><path d="M8 4h16l-3 9H11z" fill="#6fdcff"/>'),
+ potion:svg('<path d="M12 3h8v3h-1v6a10 10 0 1 1-6 0V6h-1z" fill="#cfe8ff55" stroke="#cfe8ff"/><path d="M8 19h16a8 8 0 0 1-16 0z" fill="#ff4f6d"/>'),
+ loot:svg('<path d="M11 9L9 3h14l-2 6c7 4 9 20 0 20H11C2 29 4 13 11 9z" fill="#b9773a"/><path d="M10 10h12" stroke="#ffd34d" stroke-width="3"/>')}
 function hud(){
 const gems=save.wins.slice(3).filter(Boolean).length,loot=save.wins.reduce((a,b)=>a+b,0)
 const chip=(icon,value,label,cmd)=>`<button class="res" data-do="${cmd}" aria-label="${label} ${value}"><i aria-hidden="true">${icon}</i><b>${value}</b><small>${label}</small></button>`
 return `<header class="hud"><div class="hudtop"><button class="avatar" data-do="profile">${art(save.id+3*save.sex)}<span>${title()}<small>דרגה ${rank(save)}</small><em class="xp"><u style="width:${rank(save)<6?save.xp%100:100}%"></u></em></span></button>${button('שער','home','plain')}</div>
-<div class="wallet">${chip('🪙',save.gold,'זהב','market')+chip('💎',gems,'יהלומים','quests')+chip('🧪',save.pots,'שיקויים','market')+chip('🎒',loot,'שלל','bag')}</div></header>`}
-const places=[['מגדל הסודות','story'],['שער הציד','map'],['מגדל הפעמון','bells'],['שוק הלילה','market'],['נפחייה','smith'],['מדורה','camp']]
+<div class="wallet">${chip(icons.gold,save.gold,'זהב','market')+chip(icons.silver,save.silver||0,'כסף','market')+chip(icons.gem,gems,'יהלומים','quests')+chip(icons.potion,save.pots,'שיקויים','market')+chip(icons.loot,loot,'שלל','bag')}</div></header>`}
+const places=[['מגדל הסודות','story'],['שער הציד','map'],['מגדל הפעמון','bells'],['שוק הלילה','market'],['נפחייה','smith'],['מדורה','camp'],['הפונדק','tavern']]
 function town(){
  let hint=save.legacy?'השמירה הועברה לעיר. קרבות מהגרסה הקודמת הסתיימו.':save.choice==null?'התחלה מומלצת · במגדל הסודות מחכה זיכרון אישי.':!save.forge?'בארי הנפח מוכן לשדרג את הנשק שלך.':!save.wins.some(Boolean)?'שער הציד פתוח. אפשר גם להישאר ולחקור את העיר.':'שלל הציד והיכולות מחכים בתיק ובספר הדמות.'
  show('mapview',hud()+`<div class="map"><h2>תל־פעמון</h2>${Array.from({length:14},(_,i)=>`<span aria-hidden="true" class="fly" style="left:${8+i*37%85}%;top:${15+i*53%78}%;animation-delay:-${i*.9}s"></span>`).join('')}${places.map(([n,k],i)=>button(n,k,'pin p'+i)).join('')}</div>
@@ -55,8 +63,9 @@ function visit(k){
  case 'town':return town()
  case 'profile':return page(title(),`<div class="portrait">${art(s.id+3*s.sex)}</div><b>דרגה ${rank(s)} · ${s.xp} XP</b><p>חיים ${health(s)} · התקפה ${atk(s)}</p><h3>${skills[s.id]}</h3>${ability[s.id]}<p>${weapon()}</p>${button('שינוי מראה ל'+names[1-s.sex][s.id],'swap')}`)
  case 'story':return page('מגדל הסודות','<h3>'+['העמוד האחרון','שלוש נקישות','הפסל של מחר'][s.id]+'</h3><p>'+intro[s.id]+'</p>'+(s.choice==null?'<small>הבחירה נשמרת ומשפיעה על הקרבות הבאים.</small>'+h.options.map((v,i)=>button(v+'<br><b>'+(i?'תוספת 2 התקפה':'תוספת 12 חיים')+'</b>','choose'+i)).join(''):'<article class="box">'+h.options[s.choice]+'<p>'+h.echo[s.choice]+'</p><b>'+(s.choice?'2+ התקפה':'12+ חיים')+'</b></article>'))
- case 'market':return page('שוק הלילה','<h3>שיקוי גחלת</h3><p>מרפא עד 40 חיים במקום פעולה. אפשר לשתות פעם אחת בכל קרב. האויב עדיין יתקוף.</p><p>בתיק · '+s.pots+'</p>'+button('קנייה · 15 זהב','buy','cta',s.gold<15))
+ case 'market':return page('שוק הלילה','<h3>שיקוי גחלת</h3><p>מרפא עד 40 חיים במקום פעולה. אפשר לשתות פעם אחת בכל קרב. האויב עדיין יתקוף.</p><p>בתיק · '+s.pots+'</p>'+button('קנייה · 15 זהב','buy','cta',s.gold<15)+'<h3>חלפן הכסף</h3><p>כסף נופל ממפלצות. בתיק · '+(s.silver||0)+'</p>'+button('להמיר 50 כסף ל־10 זהב','coin','',(s.silver||0)<50))
  case 'smith':return page('הנפחייה','<h3>'+weapon()+'</h3><p>״הקול במתכת שייך לך. אני רק מגביר אותו.״</p><p>התקפה נוכחית · '+atk(s)+'</p>'+(s.forge<5?button('שיפור ב־2 התקפה · '+cost+' זהב','forge','cta',s.gold<cost):'<b>הנשק הגיע לדרגה המרבית</b>'))
+ case 'tavern':return tavern()
  case 'camp':return page('מדורת המשמר','<p>בכל יציאה מתחילים עם חיים מלאים. בחרו ברכה אחת שתלווה אתכם בציד. אפשר להחליף כאן בכל עת.</p>'+['ניצוץ · מוקד אחד בתחילת הקרב','ביצור · הגנה חוסמת 90% במקום 80%'].map((t,i)=>button((s.talent===i?'✓ ':'')+t,'talent'+i,s.talent===i?'active':'')).join(''))
  case 'bells':return page('מגדל הפעמון',s.bell?'<p>הפעמון זוכר את הנגינה שלך. בתחתיתו חקוקה שמש שנייה.</p>':'<p>״תחילה להבה, אחריה הגאות, ולבסוף מה שנשאר מהאש.״</p><b>פתרון החידה יעניק 30 זהב</b><p>'+ (notes.join(' · ')||'◇ ◇ ◇')+'</p><div class="row">'+['אפר','אש','ים'].map((n,i)=>button(n,'bell'+i)).join('')+'</div>'+button('ניסיון מחדש','clear','plain'))
  case 'bag':return page('תיק המסע','<h3>בחרו נשק</h3><p>התקפה '+atk(s)+' · חיים '+health(s)+'</p>'+armStats.map(([da,dh,c],i)=>{const on=(s.w||0)===i,info=arms[s.id][i]+'<br><small>'+(i?(da>0?'+':'')+da+' התקפה · '+(dh>0?'+':'')+dh+' חיים':'מאוזן')+'</small><br>';return button(info+(on?'✓ בשימוש':owns(i)?'לצייד':'קנייה · '+c+' זהב'),(owns(i)?'equip':'buyw')+i,on?'active':'',!owns(i)&&s.gold<c)}).join('')+'<small>שדרוג הנפח חל על כל הנשקים.</small><p>שיקויי גחלת · '+s.pots+'</p>'+s.wins.map((n,i)=>n?'<p>'+monsters[i][5]+' × '+n+'</p>':'').join('')+'<small>כל ניצחון מעניק מזכרת מהאויב. המזכרות הן פריטי אוסף.</small>')
@@ -69,7 +78,11 @@ const prize=i=>20+5*i
 function battle(){
  const s=save,b=s.b,i=b.i,z=i%3,h=heroes[s.id],danger=b.turn%4===3
  const meter=(a,max)=>`<div class="bar"><i style="width:${a/max*100}%"></i></div><bdi dir="ltr">${a} / ${max}</bdi>`
- if(!b.enemy||!b.hp)return show('inner',art(b.enemy?i:s.id+s.sex*3,!!b.enemy)+'<h2>'+(b.hp?'הניצחון שלך':'הפעם נסוגים')+'</h2><p>'+b.log+'</p>'+(b.hp?'<h3>'+monsters[i][5]+' · '+prize(i)+' זהב</h3><p>'+b.reward+' XP · דרגה '+rank(s)+'</p>':'<p>נסו לחסום את המכה הכבדה, או להתחזק בנפחייה.</p>')+button('חזרה לעיר','leave','cta')+button('קרב נוסף','again'))
+ if(!b.enemy||!b.hp){
+ const won=!!b.hp,drop=(icon,n,label,k)=>`<div class="drop" style="animation-delay:${.5+k*.25}s">${icon}<b dir="ltr">${n}</b><small>${label}</small></div>`
+ show('inner end'+(won?' won':''),(won?Array.from({length:18},(_,k)=>`<span aria-hidden="true" class="rain" style="left:${k*53%100}%;animation-delay:${k*37%20/10}s">${k%3?icons.gold:icons.silver}</span>`).join(''):'')+'<div class="portrait">'+art(won?s.id+s.sex*3:i,!won)+'</div><h2>'+(won?'הניצחון שלך':'הפעם נסוגים')+'</h2><p>'+b.log+'</p>'+(won?'<div class="drops">'+drop(icons.gold,'+'+prize(i),'זהב',0)+drop(icons.silver,'+'+(b.silver||0),'כסף',1)+drop(icons.loot,'×1',monsters[i][5],2)+(b.gem?drop(icons.gem,'+1','יהלום',3):'')+'</div><p>'+b.reward+' XP · דרגה '+rank(s)+'</p>':'<p>נסו לחסום את המכה הכבדה, או להתחזק בנפחייה.</p>')+button('לאסוף ולחזור לעיר','leave','cta')+button('קרב נוסף','again'))
+ return
+ }
  const advice=danger?'מכה כבדה! הגנה תחסום '+(s.talent===1?90:80)+'% מהנזק.':b.mark?'האויב מסומן. עכשיו הזמן למכה מוגברת.':b.f>=2?ability[s.id]:'כל מכה מעניקה מוקד אחד. שניים מפעילים טכניקה.'
  show('fight',`<header>${button('→ נסיגה','retreat','plain')}<b>${lands[z]}</b><small>תור ${b.turn+1}</small></header>
  <div class="duel"><div>${monsters[i][0]}${meter(b.enemy,b.full)}${b.shield?' ◈ '+b.shield:''}</div><div>${title()}${meter(b.hp,b.max)}${b.bar?' ◈ '+b.bar:''}</div></div>
@@ -84,7 +97,7 @@ function move(m){
  if(!next)return
  busy=true
  if(m===3)save.pots--
- if(!next.enemy){next.reward=save.wins[b.i]?25:100;save.xp+=next.reward;save.gold+=prize(b.i);save.wins[b.i]++}
+ if(!next.enemy){next.silver=12+6*b.i;next.gem=b.i>2&&!save.wins[b.i];save.silver=(save.silver||0)+next.silver;next.reward=save.wins[b.i]?25:100;save.xp+=next.reward;save.gold+=prize(b.i);save.wins[b.i]++}
  save.b=next;persist()
  effects(save.id,m,b,next,()=>{busy=false;battle()})
 }
@@ -106,6 +119,8 @@ root.onclick=e=>{
  if(k==='forge'){const cost=25*(s.forge+1);if(s.gold>=cost&&s.forge<5){s.gold-=cost;s.forge++;msg='הנשק שופר'}p='smith'}
  if(k.startsWith('buyw')&&!owns(v)&&s.gold>=armStats[v][2]){s.gold-=armStats[v][2];(s.own=s.own||[]).push(s.id*3+v);s.w=v;msg='הנשק נרכש';p='bag'}
  if(k.startsWith('equip')&&owns(v)){s.w=v;p='bag'}
+ if(k.startsWith('tv')){tavernAct(k,s);p='tavern'}
+ if(k==='coin'){if((s.silver||0)>=50){s.silver-=50;s.gold+=10;msg='הומרו 50 כסף ל־10 זהב'}p='market'}
  if(k.startsWith('talent')){s.talent=v;p='camp'}
  if(k==='clear'||k==='bells'){notes=[];p='bells'}
  if(/^bell\d$/.test(k)&&!s.bell){

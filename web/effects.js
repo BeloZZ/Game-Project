@@ -24,7 +24,7 @@ function effects(id,move,old,next,done){
  }
  }
  function frame(now){
- const t=Math.min(1,(now-t0)/950),p=Math.min(1,t*2.5)
+ const t=Math.max(0,Math.min(1,(now-t0)/950)),p=Math.min(1,t*2.5)
  ctx.clearRect(0,0,960,640);ctx.lineCap='round';ctx.shadowBlur=22;ctx.shadowColor=color
  // skill cinematics: dimmed arena, rising embers, impact flash, shake and name banner
  const field=canvas.parentElement,hit=move<2&&t>.38&&t<.62

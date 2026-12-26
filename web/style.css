@@ -78,3 +78,34 @@ canvas{position:absolute;width:100%;height:100%;inset:0}
 .pin{z-index:2;background:linear-gradient(#24162e,#08060f);border-color:#a9844f}
 .fly{z-index:1}
 @media(prefers-reduced-motion:reduce){.map::before,.map::after{animation:none}}
+
+.p6{left:50%;top:74%}.p6:before{content:'🍺'}
+main.tavern{justify-content:flex-start;background:radial-gradient(ellipse at 50% 0,#a2481caa,transparent 55%),linear-gradient(#2a140c,#0d0706)}
+.npc{margin:8px 0;background:#1d100ae8;border:1px solid #c58a4a88}.npc h3{margin:4px 0}
+.dice{font-size:22px;text-align:center}
+.hearth{display:flex;justify-content:center;align-items:flex-end;gap:2px;height:56px;border-bottom:6px solid #4a2a18}
+.hearth i{width:16px;height:40px;border-radius:50% 50% 30% 30%;background:linear-gradient(#ffd66b00,#ffb02e,#e2461b);animation:flame .7s ease-in-out infinite alternate;transform-origin:bottom}
+.hearth i:nth-child(2n){height:52px;animation-delay:-.3s}.hearth i:nth-child(3n){height:30px;animation-delay:-.5s}
+@keyframes flame{to{transform:scaleY(.65) skewX(9deg)}}
+@media(prefers-reduced-motion:reduce){.hearth i{animation:none}}
+
+.ico{width:26px;height:26px;filter:drop-shadow(0 2px 2px #000a)}
+.wallet{grid-template-columns:repeat(5,1fr);gap:4px}
+.wallet .res{grid-template-columns:1fr;justify-items:center;row-gap:1px;position:relative;overflow:hidden}
+.res::after{content:'';position:absolute;top:0;bottom:0;width:14px;left:-30px;background:#fff5;transform:skewX(-20deg);animation:shine 5s infinite}
+@keyframes shine{0%,75%{left:-30px}100%{left:130%}}
+.res b{font-size:15px}
+.unit .sprite,.portrait .sprite{animation:breathe 2.8s ease-in-out infinite;transform-origin:bottom}
+@keyframes breathe{50%{scale:1 1.025;filter:drop-shadow(0 0 16px #ffd98a)}}
+.unit .sprite,.portrait .sprite{filter:drop-shadow(0 0 6px #ffd98a88) drop-shadow(0 8px 6px #000c)}
+.unit.rival .sprite{filter:drop-shadow(0 0 9px #ff4a3a99) drop-shadow(0 8px 6px #000c)}
+.portrait{position:relative;isolation:isolate}
+.portrait::before{content:'';position:absolute;left:15%;right:15%;bottom:0;height:18%;border-radius:50%;background:radial-gradient(#ffd98a88,#8a5cff44 55%,transparent 72%);z-index:-1}
+.drops{display:flex;justify-content:center;gap:8px;margin:8px 0}
+.drop{display:flex;flex-direction:column;align-items:center;flex:1;max-width:96px;padding:8px 4px;border-radius:12px;background:linear-gradient(#2b3550,#0d1424);border:1px solid #d6b378;animation:pop .5s cubic-bezier(.2,1.8,.4,1) both}
+.drop .ico{width:40px;height:40px}.drop b{font-size:19px;color:#ffe4a4}
+@keyframes pop{from{opacity:0;transform:translateY(-80px) scale(.3)}}
+main.end{position:relative;overflow:hidden;text-align:center}
+.rain{position:absolute;top:-40px;pointer-events:none;animation:rain 1.8s ease-in forwards;opacity:0}
+@keyframes rain{10%{opacity:1}to{top:100%;opacity:0;rotate:540deg}}
+@media(prefers-reduced-motion:reduce){.sprite,.res::after,.drop{animation:none!important}.rain{display:none}}

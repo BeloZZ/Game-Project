@@ -1,7 +1,7 @@
 const scope=self.registration.scope
 const prefix='nightwatch:'+scope+':'
-const cacheName=prefix+'0.2.1-arms'
-const shell=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','register.js','style.css','app.js','engine.js','effects.js','audio.js','town.webp','lands.webp','monsters.webp','heroes.webp','city.webp'].map(file=>new URL(file,scope).href)
+const cacheName=prefix+'0.2.1-loot'
+const shell=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','register.js','style.css','app.js','engine.js','effects.js','audio.js','tavern.js','town.webp','lands.webp','monsters.webp','heroes.webp','city.webp'].map(file=>new URL(file,scope).href)
 self.addEventListener('install',event=>event.waitUntil(
   caches.open(cacheName).then(cache=>cache.addAll(shell))
 ))
