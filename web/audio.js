@@ -52,7 +52,7 @@ function unlock(){
 }
 const btn=document.createElement('button')
 btn.type='button'
-btn.style.cssText='position:fixed;z-index:20;inset-inline-end:10px;top:calc(138px + env(safe-area-inset-top,0px));width:44px;height:44px;min-height:0;padding:0;margin:0;border-radius:50%;font-size:20px'
+btn.style.cssText='position:fixed;z-index:20;inset-inline-end:10px;top:calc(172px + env(safe-area-inset-top,0px));width:44px;height:44px;min-height:0;padding:0;margin:0;border-radius:50%;font-size:20px'
 function label(){btn.textContent=on?'🔊':'🔇';btn.setAttribute('aria-label',on?'השתקת מוזיקה':'הפעלת מוזיקה')}
 btn.onclick=()=>{on=!on;try{localStorage.setItem(key,on?'on':'off')}catch{}label();unlock()}
 label();document.body.append(btn)

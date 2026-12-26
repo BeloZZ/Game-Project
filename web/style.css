@@ -109,3 +109,34 @@ main.end{position:relative;overflow:hidden;text-align:center}
 .rain{position:absolute;top:-40px;pointer-events:none;animation:rain 1.8s ease-in forwards;opacity:0}
 @keyframes rain{10%{opacity:1}to{top:100%;opacity:0;rotate:540deg}}
 @media(prefers-reduced-motion:reduce){.sprite,.res::after,.drop{animation:none!important}.rain{display:none}}
+/* ===== iron & ember theme ===== */
+main{font-family:'Frank Ruhl Libre','David Libre',Georgia,serif;font-weight:700;color:#efd9a7;font-size:18px;line-height:1.45;text-shadow:0 2px 3px #000}
+main p,main small,main .box,main .quest,main .soft{color:#e6c992;opacity:1}
+main small{font-size:14px}
+main h1,main h2,main h3,.map h2{font-weight:900;color:transparent;text-shadow:none;background:linear-gradient(#fff0b8,#f0b445 55%,#a5661b);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 2px 1px #000) drop-shadow(0 0 10px #ff8a2a66)}
+main button{color:#ffd98a;font-weight:900;border:2px solid #9a7232;border-radius:6px;background:linear-gradient(#3b2a33,#1a1119 48%,#0b070c 52%,#1d1218);box-shadow:inset 0 0 0 2px #000,inset 0 0 0 3px #c99a4a55,0 5px 0 #050305,0 8px 14px #000c;transition:transform .12s,box-shadow .12s,filter .12s}
+main button:hover{filter:brightness(1.25);border-color:#ffd274}
+main button:active:not(:disabled){translate:0 4px;box-shadow:inset 0 0 12px #000,0 1px 0 #050305}
+main button.cta,main button.active,main button.on{color:#ffeab0;border-color:#ffb347;background:linear-gradient(#b3372a,#741a17 48%,#4d0c0e 52%,#7a2016);box-shadow:inset 0 0 0 2px #2a0505,0 5px 0 #260404,0 0 20px #ff6a2a88}
+main button:disabled{filter:grayscale(.8);opacity:.6}
+main button.plain{background:linear-gradient(#241a22,#0d080d)}
+.box,.npc,.quest{background:linear-gradient(#241821f2,#0e090ff2);border:2px solid #7d5c2a;border-radius:6px;box-shadow:inset 0 0 0 2px #000,0 10px 24px #000b;padding:12px}
+.quest{margin:6px 0}
+.hud,.guide,.nav{background:linear-gradient(#2a1c24,#0b070b);border-color:#a87b34}
+.wallet .res{background:radial-gradient(circle at 50% 0,#4a3040,#0c070d 75%)}
+.wallet .res b{font-size:18px}
+/* 3D city */
+.mapview{perspective:900px}
+.map{transform-style:preserve-3d;transform:rotateX(calc(7deg + var(--rx,0deg))) rotateY(var(--ry,0deg));transition:transform .25s ease-out;transform-origin:50% 60%}
+.map .pin{transform:translate(-50%,-50%) translateZ(38px);border-radius:6px;font:900 clamp(15px,4.4vw,19px) 'Frank Ruhl Libre',Georgia,serif}
+.map .pin:active{transform:translate(-50%,-50%) translateZ(18px)}
+.map h2{transform:translateZ(55px);font-size:34px}
+/* 3D arena */
+.field{perspective:700px;border:3px solid #9a7232;box-shadow:inset 0 0 60px 14px #000,0 14px 30px #000d}
+.field::after{content:'';position:absolute;left:-20%;right:-20%;bottom:-8%;height:46%;transform:rotateX(62deg);transform-origin:bottom;background:repeating-linear-gradient(90deg,#ffb34722 0 2px,transparent 2px 48px),repeating-linear-gradient(#ffb34722 0 2px,transparent 2px 34px),linear-gradient(transparent,#000b);pointer-events:none}
+.field .unit{z-index:1}.field canvas{z-index:2}
+.bar{height:16px;border:2px solid #9a7232;border-radius:3px;background:#0b0508}
+.bar i{background:linear-gradient(#ff6a5a,#8e1414);box-shadow:0 0 10px #ff4a3a}
+.duel>div:last-child .bar i{background:linear-gradient(#7dffb0,#14703e);box-shadow:0 0 10px #3aff8a}
+@media(prefers-reduced-motion:reduce){.map{transform:none;transition:none}}
+main button.avatar{border:0;background:none;box-shadow:none}
